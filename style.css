@@ -63,7 +63,7 @@ button, input, textarea, select {
     z-index: 1000;
     background: rgba(8,11,10,0.85);
     backdrop-filter: blur(20px);
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid #1687ff;
     transition: .3s;
 }
 
